@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Senin İçin ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    overflow: hidden;
+    color: white;
+}
+
+.container {
+    margin-top: 60px;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-weight: normal;
+}
+
+img {
+    width: 85%;
+    max-width: 320px;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 0 25px white;
+}
+
+/* Kalp animasyonu */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 24px;
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Canımın En Güzel Parçası ❤️</h1>
+    <h2>Seni Her Şeyden Çok Seviyorum</h2>
+
+    <<img src="askjpg.jpg" alt="Bizim Fotoğrafımız">
+</div>
+
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 20) + "px";
+    heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
